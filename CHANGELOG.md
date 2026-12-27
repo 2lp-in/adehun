@@ -8,4 +8,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- Inicialização do repositório em conformidade com a norma GOST v3.
+- Inicialização do repositório em conformidade com a norma GOST v3 (perfil Lilya), licença AGPL-3.0, `.gitignore` anti-artefatos reais de teste e `README.md` fundacional (#1).
