@@ -1,0 +1,7 @@
+# Manifesto Declarativo de Entrega Contínua (CD) — adehun
+# Princípio de presença ativa (GOST v3)
+
+[sites]
+target = "cloudflare-pages"
+domain = "adehun.2lp.in"
+dir = "site"
